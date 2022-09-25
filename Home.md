@@ -6,6 +6,7 @@ Write down on your github wiki
 * pinpoint the problem you will try to solve in your product
 
 ## Table of contents
-***
 1. What is LocalToMe?
+2. What is the purpose of LocalToMe?
+3. What is the problem LocalToMe solving?
 
