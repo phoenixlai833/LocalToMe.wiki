@@ -2,14 +2,6 @@
 
 <img width="1156" alt="Screen Shot 2022-09-26 at 11 13 42 PM" src="https://user-images.githubusercontent.com/41124039/192447308-8e940365-c080-4ae7-991d-5f2d0d75a141.png">
 
-**Prototype Links**
-<br>
-🍓 🇯🇲 : [FigJam](https://www.figma.com/file/cQSFV2HORkKv33gEqkZEbK/LocalToMe?node-id=0%3A1)
-<br>
-🍓 🇲🇴 : [Figma](https://www.figma.com/file/i6QYurksfcfo4QrhNuYZJy/LocalToMe?node-id=0%3A1)
-<br>
-📆 : [Trello](https://www.figma.com/file/i6QYurksfcfo4QrhNuYZJy/LocalToMe?node-id=0%3A1)
-
 
 
 **The Problem**
