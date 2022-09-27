@@ -19,9 +19,30 @@
 
 ### <a name='research'/>Research
 ***
-## Week 1
-**Goal** Identify a problem area and narrow down our scope to build a feasible solution.
-Problem: 
+
+**Week 1**
+<br>
+
+_Goal:_
+ Identify a problem area and narrow down our scope to build a feasible solution.
+<br>
+
+_Problem:_ There too are many resource and resource areas to address in one website or app.
+<br>
+
+_What we did:_ We separated research into categories such as transportation, healthcare, childcare, food etc and individually looked into one. Then, we got together and discussed our findings to see if there was an issue we can address. From our research, we decided to focus on a single category for a narrower scope and a more accessible one. We selected food because the other categories were very involved with the government and food felt the most accessible and immediately necessary.
+
+**Week 2**
+<br>
+
+_Goal:_
+ Research further into food banks, food insecurity, and food/fund drives to narrow the scope and identify a need.
+<br>
+
+_Problem:_ Food banks are largely unresponsive and difficult to gather people with experience.
+<br>
+
+_What we did:_ We created surveys for food banks and potential users and sent them via email and well as posted them on reddit boards and discord channels. We also looked into competitors, started prototyping design ideas and thinking about how to develop them, and continued to research to try to find unidentified problem areas that we could make a solution for. 
 
 
 ### <a name='design'/>Design
