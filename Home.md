@@ -34,4 +34,5 @@ Assist programs and government resources are there to help families in times of 
 Due to the recent effects of inflation and the pandemic, many low-income families/individuals faced the inaffordability of basic necessities and unstable living conditions.
 
 
+<img width="1595" alt="Screen Shot 2022-09-26 at 11 38 09 PM" src="https://user-images.githubusercontent.com/41124039/192451398-61456cb2-8ca7-4d3c-9195-5a7567d8a37d.png">
 
