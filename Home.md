@@ -4,9 +4,9 @@
 
 
 
-**The Problem**
-<br>
+### The Problem
 Provide easier access to local resources for the low-income and food insecure population.
+
 
 ## Table of contents
 1. [What is LocalToMe](#what-is-localtome)
