@@ -3,7 +3,6 @@
 <img width="1156" alt="Screen Shot 2022-09-26 at 11 13 42 PM" src="https://user-images.githubusercontent.com/41124039/192447308-8e940365-c080-4ae7-991d-5f2d0d75a141.png">
 
 
-
 ## The Problem
 Provide easier access to local resources for the low-income and food insecure population.
 
@@ -27,4 +26,3 @@ Due to the recent effects of inflation and the pandemic, many low-income familie
 
 
 <img width="1595" alt="Screen Shot 2022-09-26 at 11 38 09 PM" src="https://user-images.githubusercontent.com/41124039/192451398-61456cb2-8ca7-4d3c-9195-5a7567d8a37d.png">
-
