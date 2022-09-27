@@ -19,11 +19,11 @@ LocalToMe is a web app that provides low-income families/individuals with free &
 
 ### <a name='what-is-purpose'/>What is the purpose of LocalToMe?
 ***
-Assist programs and government resources are there to help families in times of need, however, navigating all the information can be difficult to understand and take action. Therefore we want to localize and simplify the process of getting aid.
+Assist programs and government resources are there to help families in times of need, however, navigating all the information can be difficult to understand and take action. Therefore we want to localize and simplify the process of getting aid. 
 
 ### <a name='what-is-problem'/> What is the problem LocalToMe solving?
 ***
-Due to the recent effects of inflation and the pandemic, many low-income families/individuals faced the inaffordability of basic necessities and unstable living conditions.
+Due to the recent effects of inflation and the pandemic, many low-income families/individuals faced the unaffordability of basic necessities and unstable living conditions. 
 
 
 <img width="1595" alt="Screen Shot 2022-09-26 at 11 38 09 PM" src="https://user-images.githubusercontent.com/41124039/192451398-61456cb2-8ca7-4d3c-9195-5a7567d8a37d.png">
