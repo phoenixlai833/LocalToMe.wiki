@@ -1,9 +1,8 @@
-
+<div align= "center">
 <img width="80" alt="logo@2x" src="https://user-images.githubusercontent.com/91308007/192612640-3001945d-7b7e-42d4-9e0c-728d39d51fa3.png">
 
 # Welcome to the LocalToMe wiki!
-
-<img width="1156" alt="Screen Shot 2022-09-26 at 11 13 42 PM" src="https://user-images.githubusercontent.com/41124039/192447308-8e940365-c080-4ae7-991d-5f2d0d75a141.png">
+</div>
 
 
 ## The Problem
