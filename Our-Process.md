@@ -9,7 +9,8 @@
 📆 : [Trello](https://trello.com/b/TGWkzLgJ/localtome)
 <br>
 📝 : [Food Bank Survey](https://docs.google.com/forms/d/1FQTds_ar_ceGs9EbfGA57Q7rDNyordjhIByH0pZvOwk/edit)
-📝 : [Project Timeline](https://docs.google.com/spreadsheets/d/1UOE4t9wECas8ruzYAq9HYKrUCj7RcuxAE-Gg4XhwE4U/edit#gid=1709744959)
+<br>
+📆 : [Project Timeline](https://docs.google.com/spreadsheets/d/1UOE4t9wECas8ruzYAq9HYKrUCj7RcuxAE-Gg4XhwE4U/edit#gid=1709744959)
 
 ## Table of contents
 1. [Research](#research)
