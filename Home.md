@@ -1,5 +1,5 @@
 <div align= "center">
-<img width="80" alt="logo@2x" src="https://user-images.githubusercontent.com/91308007/192612640-3001945d-7b7e-42d4-9e0c-728d39d51fa3.png">
+<img width="230" alt="logo@2x" src="https://user-images.githubusercontent.com/91308007/199421516-713244cb-2a3a-4907-b43b-e1f5b2a980a4.svg">
 
 # Welcome to the LocalToMe wiki!
 </div>
@@ -33,7 +33,7 @@ Due to the recent effects of inflation and the pandemic, many low-income familie
 ## <a name='our-features'/>Our App Features
 ***
 ### The Map:
-* Allow users to find specific food assistance resources near them 
+* Allow users to find specific food assistance resources near their location 
 * Provides accurate and important information caters to users' needs
 <br>
 <img width="246" alt="mapfeature" src="https://user-images.githubusercontent.com/91308007/199417945-4026fa8a-708e-40bb-a0b6-9d70dc78c2fc.png">
