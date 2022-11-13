@@ -13,7 +13,8 @@
 📆 : [Project Timeline](https://docs.google.com/spreadsheets/d/1UOE4t9wECas8ruzYAq9HYKrUCj7RcuxAE-Gg4XhwE4U/edit#gid=1709744959)
 <br>
 🔢 : [Database-ERD](https://app.diagrams.net/#G1RU_t_eVzutBtenU6uivicex8QLxZW89U)
-
+<br>
+📱 : [Expo Repo](https://github.com/Pho86/LocalToMe_Expo)
 
 
 ## Table of contents
