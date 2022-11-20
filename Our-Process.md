@@ -14,6 +14,8 @@
 <br>
 🔢 : [Database-ERD](https://app.diagrams.net/#G1RU_t_eVzutBtenU6uivicex8QLxZW89U)
 <br>
+📱 : [Expo Page](https://expo.dev/@localtome/LocalToMe)
+<br>
 📱 : [Expo Repo](https://github.com/Pho86/LocalToMe_Expo)
 
 
