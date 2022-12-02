@@ -55,7 +55,7 @@ _What we did:_ We created surveys for food banks and potential users and sent th
 
 ### <a name='design'/>Design
 ***
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+LocalToMe's [Styleguide 💅✨](https://www.figma.com/file/i6QYurksfcfo4QrhNuYZJy/LocalToMe?node-id=28%3A3&t=oBgOEGBD0kTgqTLM-1) link
 
 
 ### <a name='development'/>Development
