@@ -55,7 +55,7 @@ _What we did:_ We created surveys for food banks and potential users and sent th
 
 ### <a name='design'/>Design
 ***
-LocalToMe's [Styleguide 💅✨](https://www.figma.com/file/i6QYurksfcfo4QrhNuYZJy/LocalToMe?node-id=28%3A3&t=oBgOEGBD0kTgqTLM-1) link
+LocalToMe's [Styleguide 💅✨](https://www.figma.com/file/i6QYurksfcfo4QrhNuYZJy/LocalToMe?node-id=28%3A3&t=oBgOEGBD0kTgqTLM-1) 
 
 
 ### <a name='development'/>Development
