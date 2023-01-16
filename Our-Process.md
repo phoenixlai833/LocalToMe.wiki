@@ -60,4 +60,4 @@ LocalToMe's [Styleguide 💅✨](https://www.figma.com/file/i6QYurksfcfo4QrhNuYZ
 
 ### <a name='development'/>Development
 ***
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+With a tight schedule, we used project management tools to keep track of our schedule and tasks. First we tackled the MVP - the map functionality, and continued to develop the functionality of other features as the design was created. Once the design was finalized we built out the front end according to the Figma and continued to work on the features in tandem.
